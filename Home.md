@@ -17,6 +17,9 @@ Welcome to the ark_stateestimation wiki!
     * Published Topics: `/odometry/filtered`
     * Dynamic Reconfigs: `kalman_q` , `kalman_t`
 
+### References:
+* One dimensional Kalman filter referred from : <http://interactive-matter.eu/blog/2009/12/18/filtering-sensor-data-with-a-kalman-filter/>
+
 ### Further developmental goals:
 * Use square based or grid fitting methods to localize over IARC mission 7 grid using bottom facing camera.
 * Fuse optical flow from bottom facing px4flow, imu and grid information for a robust state estimation over IARC mission 7 arena.
